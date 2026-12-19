@@ -25,6 +25,7 @@ public class Kadane_Algorithm {
 
     }
 
+    // Time -> O(n) , Space -> O(1)
     public static  int maxSubArray_Optimal(int[] nums) {
         int currentSum = 0 ;
         int MAX_SUM = Integer.MIN_VALUE;
@@ -37,6 +38,7 @@ public class Kadane_Algorithm {
         return MAX_SUM;
     }
 
+    // Time -> O(n^2) , Space -> O(1)
     public static  int maxSubArray_Better(int[] nums) {
 
         int currentSum = 0 ;
@@ -51,6 +53,7 @@ public class Kadane_Algorithm {
         return MAX_SUM;
     }
 
+    // Time -> O(n^3) , Space -> O(1)
     public static  int maxSubArray_Brute_Force(int[] nums) {
 
         int MAX_SUM = Integer.MIN_VALUE;
