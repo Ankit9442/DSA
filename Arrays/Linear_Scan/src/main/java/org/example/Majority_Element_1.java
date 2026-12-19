@@ -25,6 +25,8 @@ public class Majority_Element_1 {
     }
 
     // Time -> O(n) , Space -> O(1)
+    // Boyer Moore Voting Algorithm
+    // Core intuition - majority element appear more than n/2 time , Even if every non-majority element cancel one majority element , it remains
     public static int majorityElement_Optimal_Approach(int[] nums) {
         int count = 0 ;
         int value = nums[0];
